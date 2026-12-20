@@ -1,1 +1,1 @@
-{"versionCode":3,"versionName":"2.1","notes":"新增检查更新：以后在应用里点「检查更新」即可升级","sha256":"6206402858469a387ef97b4dab2a9e8021f9fdc7529b33bd6570d1cc468f9710"}
+{"versionCode":4,"versionName":"2.2","notes":"检查更新改走 jsDelivr 通道（云手机可达）","sha256":"278c35366dd324bb13ad6ee52b60acbe8ac183faf89ec65c93eeceb3c3b4b798"}
